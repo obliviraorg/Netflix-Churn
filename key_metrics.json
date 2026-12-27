@@ -1,0 +1,59 @@
+{
+  "churned_recent_login": 0.13568847852268165,
+  "active_lapsed": 0.24897592167049656,
+  "users": 50000,
+  "churn_rate": 0.19928,
+  "churn_ci": [
+    0.1958018125184159,
+    0.20280439207158588
+  ],
+  "churned_users": 9964,
+  "mrr": 616167.0,
+  "mrr_churned": 122380.35999999999,
+  "arr_churned": 1468564.3199999998,
+  "viewer_share": {
+    "Light (<60 min/day)": 17.2,
+    "Moderate": 62.0,
+    "Heavy (\u2265240 min/day)": 20.8
+  },
+  "high_binge": 0.33572,
+  "dormant30": 0.48,
+  "lapsed45": 0.23256,
+  "tier_churn": {
+    "Basic": 0.1924,
+    "Standard": 0.2009,
+    "Premium": 0.2039
+  },
+  "fee_churn": {
+    "7.99": 0.2027,
+    "12.99": 0.1983,
+    "15.99": 0.1969
+  },
+  "tier_p": 0.03255496127182304,
+  "premium_minus_basic_pp": 1.1573247865533542,
+  "cohort_churn": {
+    "New (<6m)": 0.2039,
+    "Established (6\u201324m)": 0.2043,
+    "Veteran (>24m)": 0.1958
+  },
+  "peak_month": 19,
+  "peak_month_rate": 0.2330654420206659,
+  "n_tests": 29,
+  "n_raw_sig": 2,
+  "n_holm_sig": 0,
+  "max_abs_r": 0.006852107246939045,
+  "scan_segments": 108,
+  "scan_p": 0.8303393213572854,
+  "scan_max_z": 2.1120662689208984,
+  "auc_lr": 0.5006853097057404,
+  "auc_gb": 0.49411148411103945,
+  "mde_tier_pp": 1.35,
+  "on_ladder": 0.33396,
+  "under_n": 16721,
+  "over_n": 16581,
+  "under_month": 89024.0,
+  "over_month": 84468.0,
+  "per_pp_year": 73940.04000000001,
+  "gross_mis_year": 2081904.0,
+  "exp_n_2pp": 6019
+}
